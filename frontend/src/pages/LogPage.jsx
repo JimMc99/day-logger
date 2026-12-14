@@ -881,6 +881,16 @@ export default function LogPage() {
           {selected.slug === 'nappy' && (
             <>
               <div className="field">
+                <label>Date</label>
+                <input
+                  className="input"
+                  type="date"
+                  value={entryDate}
+                  onChange={e => setEntryDate(e.target.value)}
+                />
+              </div>
+
+              <div className="field">
                 <label>Time</label>
                 <input
                   className="input"
