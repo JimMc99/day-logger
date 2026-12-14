@@ -752,9 +752,6 @@ export default function LogPage() {
                   value={entryDate}
                   onChange={e => setEntryDate(e.target.value)}
                 />
-                <small>
-                  Used internally to work out the dates of each action.
-                </small>
               </div>
 
               <div className="field">
